@@ -1,0 +1,23 @@
+# Meal Planner releases
+
+This repo holds the downloads for **Meal Planner**: a household recipe library, meal calendar, pantry and pantry-aware shopping list, on a Windows PC and on phones. The source code is private; this repo has only the release files.
+
+## Download
+
+Open the [Releases page](https://github.com/VibeForgeDev/meal-planner-releases/releases) and download from the newest release:
+
+- **Windows:** `MealPlanner-<version>.msi`. Run it; it installs for your Windows account only.
+- **Android:** `MealPlanner-<version>.apk`. Open it on the phone and allow your browser or file app to install it.
+- **iPhone:** not downloaded from here; it is installed through TestFlight.
+
+Installed copies check this repo when they open (at most once a day) and offer new versions in **Settings > Updates**, so you only download by hand once.
+
+## What's in each release
+
+- `MealPlanner-<version>.msi` and `MealPlanner-<version>.apk`: the apps.
+- `latest.json`: the versions, sizes and SHA-256 checksums the apps check before installing an update.
+- `latest.json.sig`: a signature over that file. The apps install an update only when it is signed with Meal Planner's release key, and Android installs one only when it is signed by the same key as the app already on the phone.
+
+## License
+
+Copyright (c) 2026 VibeForgeDev. All rights reserved. See [LICENSE](LICENSE).

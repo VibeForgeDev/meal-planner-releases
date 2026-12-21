@@ -1,5 +1,8 @@
 # Meal Planner releases
 
+> [!TIP]
+> **Support KitchenSmith.** KitchenSmith is free. If it helps you, please consider a donation to support its development: [**Donate $20 on GitHub Sponsors**](https://github.com/sponsors/VibeForgeDev/sponsorships?sponsor=VibeForgeDev&frequency=one-time&amount=20) (one time; you can change the amount, or choose monthly).
+
 This repo holds the downloads for **Meal Planner**: a household recipe library, meal calendar, pantry and pantry-aware shopping list, on a Windows PC and on phones. The source code is private; this repo has only the release files.
 
 ## Download

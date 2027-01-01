@@ -27,6 +27,33 @@ Install KitchenSmith on the Windows PC first. Then:
 
 The extension does not update itself. For a new version, download the new zip, replace the folder's contents, and click the reload arrow on the extension's card in `chrome://extensions`.
 
+## AI assistants (MCP)
+
+KitchenSmith 2.0.12 and later on Windows can connect to an AI assistant on the same PC, such as Claude. You can ask it to find, add or change recipes, plan meals, and keep your pantry and shopping list. It can't delete a recipe.
+
+In KitchenSmith, open **Settings > AI assistants (MCP)**. Everything below is there to copy.
+
+**Claude Code:** paste this into PowerShell, then start a new Claude Code session:
+
+```powershell
+claude mcp add --scope user --transport http kitchensmith http://127.0.0.1:5000/mcp
+```
+
+**Claude Desktop** (needs [Node.js](https://nodejs.org)): open **Settings > Developer > Edit config**, paste this into the file, then quit and reopen Claude Desktop. If the file already lists other servers, add only the `kitchensmith` part beside them.
+
+```json
+{
+  "mcpServers": {
+    "kitchensmith": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "http://127.0.0.1:5000/mcp"]
+    }
+  }
+}
+```
+
+KitchenSmith must be running (in the tray is fine). Only programs on the same PC can connect, and what an assistant reads goes to the company that runs it. To stop all access, turn off the switch in **Settings > AI assistants (MCP)**.
+
 ## What's in each release
 
 - `KitchenSmith-<version>.msi` and `KitchenSmith-<version>.apk`: the apps.
